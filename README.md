@@ -2,6 +2,10 @@
 
 Python studies, experiments, and project work covering the machine-learning workflow from data preparation through model training and evaluation.
 
+[![Photos of waste are boxed and labelled, then scored class by class.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 ## Repository layout
 
 - `Machine Learning Code/` — learning exercises and implementations
